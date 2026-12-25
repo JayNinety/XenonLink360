@@ -1,0 +1,12 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+.kotlin/
+__pycache__/
+*.pyc
+*.xex
+*.elf
+*.map
+.DS_Store
+Thumbs.db

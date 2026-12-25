@@ -1,0 +1,3 @@
+load_address = 0x91e00000
+module_flags = ["DLL"]
+version = "1.0.0.0"
