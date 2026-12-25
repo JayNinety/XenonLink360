@@ -21,7 +21,7 @@ From the Xenon Forge root:
 ```bash
 bin/buck2 build -m ppc64-ilp32 \
     //src/examples/audio_relay:audio_relay \
-    --out AudioRelay.xex
+    --out XenonLink360.xex
 ```
 
 The official Xenon Forge Git URL and required revision must be
